@@ -1,0 +1,10 @@
+{
+  "name": "sartoria",
+  "version": "1.0.0",
+  "description": "Critica e rifinitura su misura delle interfacce, con comandi in italiano e misure prese dal codice.",
+  "author": { "name": "Alessio Di Como", "url": "https://github.com/alessiodicomo" },
+  "homepage": "https://github.com/alessiodicomo/sartoria",
+  "repository": "https://github.com/alessiodicomo/sartoria",
+  "license": "MIT",
+  "keywords": ["design", "critica", "ui", "accessibilita", "italiano"]
+}

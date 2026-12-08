@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Forno Esempio · Pane a lievitazione naturale a Pistoia</title>
+<meta name="description" content="Pane a lievitazione naturale, schiacciate e dolci della tradizione toscana. Aperti dalle 7. Ordina il pane per domani su WhatsApp.">
+<style>
+:root{--sfondo:#FBF7F0;--superficie:#F3EADB;--testo:#2B2118;--testo-2:#5E5246;--primario:#8F3E1F;--su-primario:#FFFFFF;--bordo:#2B21181A;--raggio:8px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--sfondo);color:var(--testo);font:400 17px/1.6 Georgia,'Times New Roman',serif}
+a{color:var(--primario)}
+:focus-visible{outline:2px solid var(--primario);outline-offset:3px;border-radius:4px}
+.contenitore{max-width:1120px;margin:0 auto;padding:0 24px}
+header{border-bottom:1px solid var(--bordo)}
+header .contenitore{display:flex;justify-content:space-between;align-items:center;height:64px}
+.marchio{font-size:20px;font-weight:600;letter-spacing:-.01em;text-decoration:none;color:var(--testo)}
+nav a{margin-left:24px;font:500 15px/1 system-ui,sans-serif;text-decoration:none;color:var(--testo-2)}
+.apertura{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;padding:80px 0 96px}
+.occhiello{font:500 15px/1.4 system-ui,sans-serif;color:var(--testo-2);margin:0 0 16px}
+h1{font-size:clamp(40px,3vw + 24px,64px);line-height:1.05;letter-spacing:-.02em;font-weight:500;margin:0 0 24px;text-wrap:balance}
+.apertura p{font-size:19px;color:var(--testo-2);max-width:34ch;margin:0 0 32px}
+.azioni{display:flex;gap:16px;align-items:center;flex-wrap:wrap;font-family:system-ui,sans-serif}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:var(--raggio);background:var(--primario);color:var(--su-primario);font-weight:600;font-size:16px;text-decoration:none;transition:background-color .15s}
+.btn:hover{background:#7A3418}
+.secondaria{font-weight:500;font-size:16px}
+.vetrina{background:var(--superficie);border-radius:12px;aspect-ratio:4/5;display:grid;place-items:center}
+.orari{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;padding:48px 0;border-top:1px solid var(--bordo);font-family:system-ui,sans-serif}
+.orari h2{font:600 15px/1.4 system-ui,sans-serif;margin:0 0 8px;color:var(--testo-2)}
+.orari p{margin:0;font-size:17px;font-variant-numeric:tabular-nums}
+footer{border-top:1px solid var(--bordo);padding:24px 0 40px;font:400 14px/1.5 system-ui,sans-serif;color:var(--testo-2)}
+@media (max-width:760px){.apertura{grid-template-columns:1fr;padding:48px 0 64px;gap:32px}.orari{grid-template-columns:1fr}nav{display:none}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head>
+<body>
+<header><div class="contenitore"><a class="marchio" href="/">Forno Esempio</a>
+<nav aria-label="Principale"><a href="#pane">Il pane</a><a href="#orari">Orari</a><a href="#dove">Dove siamo</a></nav></div></header>
+<main class="contenitore">
+<section class="apertura">
+<div>
+<p class="occhiello">Via Esempio 12, Pistoia · aperto dalle 7</p>
+<h1>Pane a lievitazione naturale, sfornato due volte al giorno</h1>
+<p>Lievito madre, farine di grani toscani macinate a pietra, 24 ore di lievitazione. Schiacciate e dolci il fine settimana.</p>
+<div class="azioni"><a class="btn" href="https://wa.me/390000000000">Ordina il pane per domani</a><a class="secondaria" href="tel:+390573000000">0573 000000</a></div>
+</div>
+<div class="vetrina" role="img" aria-label="Disegno di una pagnotta con tre tagli">
+<svg width="62%" viewBox="0 0 200 140" aria-hidden="true"><ellipse cx="100" cy="82" rx="92" ry="52" fill="#C27A45"/><ellipse cx="100" cy="74" rx="84" ry="44" fill="#D9955C"/><path d="M58 52q14 22 8 46M96 44q14 26 6 54M134 52q12 22 6 46" stroke="#F2D3A6" stroke-width="7" fill="none" stroke-linecap="round"/></svg>
+</div>
+</section>
+<section class="orari" id="orari">
+<div><h2>Da lunedì a sabato</h2><p>7:00 – 13:30 · 16:30 – 19:30</p></div>
+<div><h2>Domenica</h2><p>7:30 – 12:30</p></div>
+<div><h2>Chiuso</h2><p>mercoledì pomeriggio</p></div>
+</section>
+</main>
+<footer><div class="contenitore">Forno Esempio di M. Esempio · P.IVA 00000000000 · <a href="/privacy">Privacy</a> · <a href="/cookie">Cookie</a> · Attività di fantasia, usata come esempio</div></footer>
+</body></html>

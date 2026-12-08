@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "sartoria",
+  "description": "Critica e rifinitura su misura delle interfacce, con comandi in italiano.",
+  "owner": { "name": "Alessio Di Como", "url": "https://github.com/alessiodicomo" },
+  "plugins": [
+    {
+      "name": "sartoria",
+      "source": "./",
+      "description": "misura, rifinisci, osa, smorza, asciuga, tipografia, colore, ritmo, mobile, stati, accessibile, chiarisci, cartamodello: critica con punteggio e rifinitura di siti, web app e gestionali.",
+      "version": "1.0.0",
+      "author": { "name": "Alessio Di Como" },
+      "keywords": ["design", "critica", "ui", "ux", "accessibilita", "tipografia", "italiano"],
+      "category": "design",
+      "strict": false
+    }
+  ]
+}
